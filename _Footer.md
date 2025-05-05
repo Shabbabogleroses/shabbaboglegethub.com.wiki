@@ -1,1 +1,1 @@
-[youtube.com/channel/UCNYdgMbEzQQgrwQhO-LGYhg](https://www.youtube.com/channel/UCNYdgMbEzQQgrwQhO-LGYhg)[shabbabogle](youtube.com/channel/UCNYdgMbEzQQgrwQhO-LGYhg)
+[youtube.com/channel/UCNYdgMbEzQQgrwQhO-LGYhg](https://www.youtube.com/channel/UCNYdgMbEzQQgrwQhO-LGYhg)[shabbabogle](youtube.com/channel/UCNYdgMbEzQQgrwQhO-LGYhggoogle-site-verification=nKDEIuIMbSssA6U1CDA1ldyjjySVvZrFCsivW8EopRg
